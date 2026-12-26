@@ -1,0 +1,13 @@
+name: "Health Vietnam Salary & BHXH Suite"
+description: "Free Vietnam 2026 Gross-to-Net salary, Personal Income Tax (PIT), and BHXH/BHYT/BHTN social insurance calculators with a read-only Streamable HTTP MCP API (calculate_vn_salary_benefits)."
+source_url: "https://github.com/healthvietnam/healthvietnam.com"
+category: "Payroll APIs"
+tags:
+  - "api"
+  - "payroll-tax"
+  - "benefits"
+  - "hr"
+  - "payroll"
+icon_url: "https://healthvietnam.com/favicon.ico"
+markdown: "## Overview\n\nHealth Vietnam provides a free, deterministic Vietnam 2026 Salary, Gross-to-Net, Personal Income Tax (PIT), and Social/Health Insurance (BHXH/BHYT/BHTN) calculation suite alongside its Remote MCP API (`calculate_vn_salary_benefits`).\n\n## Features\n\n- Deterministic statutory Vietnam Law 2026 Gross-to-Net and Net-to-Gross payroll calculations\n- Personal Income Tax (Thuế TNCN) bracket breakdown, personal & dependent deductions, and social/health/unemployment insurance (BHXH, BHYT, BHTN) splits\n- 10 specialized bilingual payroll, overtime, severance, maternity benefit, and regional minimum-wage web calculators\n- Zero-auth read-only Remote Streamable HTTP MCP tool (`calculate_vn_salary_benefits`) at `https://healthvietnam.com/mcp` returning transparent methodology dossiers\n- Client-side browser execution with Zero-PHI privacy architecture and no sign-up required\n\n## Pricing\n\nFree (no account or API key required).\n\n## Links\n\n- GitHub & MCP Docs: <https://github.com/healthvietnam/healthvietnam.com>\n- Remote MCP Discovery: <https://healthvietnam.com/.well-known/mcp.json>\n"
+updated_at: "2026-12-24 14:25"
