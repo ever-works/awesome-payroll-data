@@ -1,19 +1,18 @@
 ## Details
 
-EFT005 Local builds, validates, and reverse-parses Canadian Payments Canada Standard 005 (CPA 005) 1,464-byte Direct Deposit (C) and PAD (D) files for RBC, TD, BMO, Scotiabank, CIBC, and Desjardins. Processing runs inside browser RAM under Content-Security-Policy connect-src 'none' with zero file uploads and zero cookies.
+EFT005 Local builds, validates and reverse-parses 1,464-byte Payments Canada Standard 005 (CPA 005) files, for direct deposit (C) and pre-authorized debit (D). Files are processed in the browser, and the page's security policy blocks outgoing connections. It prepares the payment file only: it does not calculate pay or deductions and does not send the file to the bank.
 
-It anchors our 3-tool browser-local Canadian compliance trio alongside ROESheet Local (Service Canada ROE Web .BLK XML W-2.0 validator, clean/rejected splitter, and masked-SIN reference PDFs) and T2202Sheet Local (CRA T2202 and T619 tuition XML pre-flight validator, O/A/C splitter, CSV batch builder, and bilingual EN/FR reference PDFs).
+The same maker offers ROESheet Local, which checks and builds Record of Employment files for Service Canada's ROE Web.
 
 ## Pricing
 
-Free Preview is open now across all three tools ($0, checkout disabled) with no signup and synthetic sample files.
+Free preview with no signup and synthetic sample files. Paid licenses are planned; checkout is currently disabled.
 
 ## Notes
 
-Independent formatting and pre-check utilities. Not affiliated with Payments Canada, any Canadian bank, Service Canada, ESDC, or the Canada Revenue Agency (CRA). Test EFT files with FCN 0000 or your bank sandbox before releasing live funds; exported ROE and T2202 reference PDFs are not official government forms.
+Independent formatting tool, not affiliated with Payments Canada, any bank, Service Canada or the Canada Revenue Agency. Test files with your bank before releasing live funds.
 
 ## Links
 
-- EFT005 Local (CPA 005 EFT): <https://eft005.deepfundai.com/>
-- ROESheet Local (ROE Web W-2.0): <https://roe.deepfundai.com/>
-- T2202Sheet Local (CRA T2202 XML): <https://t2202.deepfundai.com/>
+- Website: <https://eft005.deepfundai.com/>
+- ROESheet Local: <https://roe.deepfundai.com/>
