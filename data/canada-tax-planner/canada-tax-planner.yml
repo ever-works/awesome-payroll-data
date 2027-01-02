@@ -1,0 +1,11 @@
+name: "Canada Tax Planner"
+description: "Free 2027 paycheque calculator for Canada: compares net pay per cheque in December 2026 and January 2027 after income tax, CPP or QPP, EI and QPIP, for every province and territory. No account needed."
+source_url: "https://canadataxplanner.com/paycheque-2027"
+category: "Payroll Software"
+tags:
+  - "payroll-tax"
+  - "small-business"
+  - "payroll"
+icon_url: "https://icons.duckduckgo.com/ip3/canadataxplanner.com.ico"
+markdown: "## Details\n\nCanada Tax Planner has a free 2027 paycheque calculator for Canada. Enter a salary, a pay frequency and a province or territory. It shows the last cheque of December 2026, the first cheque of January 2027 and the average cheque of each year, after income tax, CPP or QPP, EI and, in Quebec, QPIP.\n\nThe page also explains why the January cheque is smaller for people who reached the yearly CPP and EI maximums.\n\nIt is a calculator, not payroll software: it does not pay employees, send remittances or produce T4 slips.\n\n## Pricing\n\nThe calculator is free and needs no account.\n\n## Notes\n\nResults are estimates based on the CRA payroll formulas (T4127, January 2027). Independent site, not affiliated with the Canada Revenue Agency or Revenu Québec.\n\n## Links\n\n- 2027 paycheque calculator: <https://canadataxplanner.com/paycheque-2027>\n- Website: <https://canadataxplanner.com/>\n"
+updated_at: "2027-01-02 16:00"
